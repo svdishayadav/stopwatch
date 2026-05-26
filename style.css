@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+h1{
+    color: #23ee18;
+    text-shadow: 2px 2px 4px #000000;
+
+}
+button{
+    background-color: #aea7c2;
+    color: rgb(199, 15, 159);
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+#display{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ee181fb2;
+    text-shadow: 1px 1px 1px #000000;
+}
